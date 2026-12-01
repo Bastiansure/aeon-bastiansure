@@ -9,5 +9,13 @@
     "consecutive_failures": 15,
     "success_rate": 0,
     "last_error": "direct: Not logged in · Please run /login"
+  },
+  "auto-merge": {
+    "last_dispatch": "2026-12-01T07:17:44Z",
+    "last_status": "dispatched"
+  },
+  "aeon-update": {
+    "last_dispatch": "2026-12-01T07:17:44Z",
+    "last_status": "dispatched"
   }
 }
