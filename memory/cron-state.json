@@ -23,12 +23,12 @@
   },
   "aeon-update": {
     "last_dispatch": "2026-12-02T04:59:41Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-01T07:18:23Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-02T05:00:01Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "direct: Not logged in · Please run /login"
   }
