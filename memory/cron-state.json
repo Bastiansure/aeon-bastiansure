@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2026-12-02T04:59:41Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-03T04:58:20Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-02T05:00:04Z",
     "total_runs": 16,
     "total_successes": 0,
@@ -11,8 +11,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "auto-merge": {
-    "last_dispatch": "2026-12-02T04:59:41Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-03T04:58:20Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-02T05:00:02Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -22,8 +22,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "aeon-update": {
-    "last_dispatch": "2026-12-02T04:59:41Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-03T04:58:20Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-02T05:00:01Z",
     "total_runs": 2,
     "total_successes": 0,
