@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2026-12-14T08:45:48Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-16T02:39:23Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-14T08:46:07Z",
     "total_runs": 29,
     "total_successes": 0,
@@ -11,8 +11,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "auto-merge": {
-    "last_dispatch": "2026-12-15T06:35:13Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-16T02:39:23Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-15T06:35:39Z",
     "total_runs": 15,
     "total_successes": 0,
