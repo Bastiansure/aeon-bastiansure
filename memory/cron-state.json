@@ -11,8 +11,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "auto-merge": {
-    "last_dispatch": "2026-12-17T16:31:01Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-18T17:53:51Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-17T16:31:30Z",
     "total_runs": 18,
     "total_successes": 0,
