@@ -11,8 +11,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "auto-merge": {
-    "last_dispatch": "2026-12-27T17:07:39Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T20:48:10Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-27T17:07:56Z",
     "total_runs": 28,
     "total_successes": 0,
@@ -22,8 +22,8 @@
     "last_error": "direct: Not logged in · Please run /login"
   },
   "aeon-update": {
-    "last_dispatch": "2026-12-21T19:48:02Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T20:48:10Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-21T19:48:22Z",
     "total_runs": 6,
     "total_successes": 0,
