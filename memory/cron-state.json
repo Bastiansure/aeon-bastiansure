@@ -12,12 +12,12 @@
   },
   "auto-merge": {
     "last_dispatch": "2027-01-01T16:05:38Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-31T18:41:56Z",
-    "total_runs": 32,
+    "last_status": "failed",
+    "last_failed": "2027-01-01T16:06:05Z",
+    "total_runs": 33,
     "total_successes": 0,
-    "total_failures": 32,
-    "consecutive_failures": 32,
+    "total_failures": 33,
+    "consecutive_failures": 33,
     "success_rate": 0,
     "last_error": "direct: Not logged in · Please run /login"
   },
